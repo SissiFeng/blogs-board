@@ -1,0 +1,1 @@
+{"id":"23b87688671e81b4c611b0a6","blogId":"a2408b05618bb5dde41e90b0","blog":"菜园前端","url":"https://note.noxussj.top/document/ai-sdk/application/persistence","title":"MySQL 聊天记录持久化与多轮对话","date":"2026-11-28T15:54:50+00:00","tags":["编程","前端","Node.js","技术教程"],"summary":"使用 MySQL 保存聊天消息，让模型在服务重启后仍能读取历史并继续对话。","content":"使用 MySQL 保存聊天消息，让模型在服务重启后仍能读取历史并继续对话。","truncated":false}

@@ -1,0 +1,1 @@
+{"id":"974028474aa4492944b78ba9","blogId":"a2408b05618bb5dde41e90b0","blog":"菜园前端","url":"https://note.noxussj.top/document/ai-sdk/application/express-api","title":"Express AI 接口：向浏览器返回流式回答","date":"2026-11-28T15:54:50+00:00","tags":["编程","前端","Node.js","技术教程"],"summary":"使用 Express 接收浏览器消息，调用模型并将流式回答逐段返回给前端。","content":"使用 Express 接收浏览器消息，调用模型并将流式回答逐段返回给前端。","truncated":false}
