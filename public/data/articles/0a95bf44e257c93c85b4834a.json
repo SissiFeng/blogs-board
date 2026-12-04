@@ -1,0 +1,1 @@
+{"id":"0a95bf44e257c93c85b4834a","blogId":"a2408b05618bb5dde41e90b0","blog":"菜园前端","url":"https://note.noxussj.top/document/ai-security/guide/prompt-injection","title":"提示词注入","date":"2026-12-03T15:14:46+00:00","tags":["编程","前端","Node.js","技术教程"],"summary":"通过信息泄露和未授权工具调用实验，理解直接与间接提示词注入的原理及基础防护方法。","content":"通过信息泄露和未授权工具调用实验，理解直接与间接提示词注入的原理及基础防护方法。","truncated":false}

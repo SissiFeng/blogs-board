@@ -1,0 +1,1 @@
+{"id":"967b599a8b19c507dfca3860","blogId":"a2408b05618bb5dde41e90b0","blog":"菜园前端","url":"https://note.noxussj.top/document/ai-security/advanced/mcp-security","title":"MCP 安全","date":"2026-12-03T15:14:46+00:00","tags":["编程","前端","Node.js","技术教程"],"summary":"沿着一次物流查询，学会限制 MCP 连接目标、验证调用者权限，并控制发给外部服务的数据。","content":"沿着一次物流查询，学会限制 MCP 连接目标、验证调用者权限，并控制发给外部服务的数据。","truncated":false}

@@ -1,0 +1,1 @@
+{"id":"79103c63f232f4de9c9b6c17","blogId":"a2408b05618bb5dde41e90b0","blog":"菜园前端","url":"https://note.noxussj.top/document/ai-security/protection/resource-protection","title":"资源消耗防护","date":"2026-12-03T15:14:46+00:00","tags":["编程","前端","Node.js","技术教程"],"summary":"限制 AI 请求频率与并发数量，设置请求超时并主动取消请求。","content":"限制 AI 请求频率与并发数量，设置请求超时并主动取消请求。","truncated":false}
