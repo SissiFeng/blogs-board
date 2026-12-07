@@ -1,0 +1,1 @@
+{"id":"d83f96c0d4ba7b02dbe59fa3","blogId":"550bad2bfef37510c4c37a50","blog":"流动","url":"https://liudon.com/posts/hugo-blog-domestic-origin/","title":"博客加速实践：补齐国内回源的最后一公里","date":"2026-12-07T04:34:00+00:00","tags":["技术","生活"],"summary":"记录国内海外双线路博客接入国内 VPS 静态源站，消除 CDN 冷缓存跨国回源延迟的实践。","content":"记录国内海外双线路博客接入国内 VPS 静态源站，消除 CDN 冷缓存跨国回源延迟的实践。","truncated":false}
