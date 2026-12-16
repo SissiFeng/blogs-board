@@ -1,0 +1,1 @@
+{"id":"eaa016b9a694ace745fce298","blogId":"8c8f9d420113df600fcf49d6","blog":"Gin的个人博客","url":"https://xygin.vercel.app/blog/agent_01","title":"从对话到 Agent：原生 SDK、记忆与 MCP","date":"2026-11-04T00:00:00+00:00","tags":["全栈","Agent"],"summary":"用 OpenAI 兼容接口理解消息历史、流式回复、工具调用循环和 MCP 会话的完整生命周期。","content":"用 OpenAI 兼容接口理解消息历史、流式回复、工具调用循环和 MCP 会话的完整生命周期。","truncated":false}

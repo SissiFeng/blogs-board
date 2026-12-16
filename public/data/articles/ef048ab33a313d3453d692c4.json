@@ -1,0 +1,1 @@
+{"id":"ef048ab33a313d3453d692c4","blogId":"8c8f9d420113df600fcf49d6","blog":"Gin的个人博客","url":"https://xygin.vercel.app/blog/agent-01","title":"Agent项目复盘01: 基于langchain接入mcp","date":"2026-10-07T00:00:00+00:00","tags":["全栈","Agent"],"summary":"为 Agent 接入 MCP 服务，以便调用其他厂商提供的工具","content":"为 Agent 接入 MCP 服务，以便调用其他厂商提供的工具","truncated":false}
