@@ -1,1 +1,0 @@
-{"id":"a7c97077533e860558e6823e","blogId":"8c8f9d420113df600fcf49d6","blog":"Gin的个人博客","url":"https://xygin.vercel.app/blog/nextjs-build-memory","title":"Next.js 构建内存不足：诊断与验证","date":"2026-10-08T00:00:00+00:00","tags":["全栈","Agent"],"summary":"区分 V8 堆上限与系统内存不足，记录构建环境、采集 profile，并验证依赖和预渲染带来的开销。","content":"区分 V8 堆上限与系统内存不足，记录构建环境、采集 profile，并验证依赖和预渲染带来的开销。","truncated":false}

@@ -1,1 +1,0 @@
-{"id":"06ef49944fee12101d21cb96","blogId":"8c8f9d420113df600fcf49d6","blog":"Gin的个人博客","url":"https://xygin.vercel.app/blog/agent-02","title":"Agent项目复盘02: postgres和checkpointer","date":"2026-10-08T00:00:00+00:00","tags":["全栈","Agent"],"summary":"用 PostgreSQL 持久化 LangGraph 的对话状态,并按用户隔离","content":"用 PostgreSQL 持久化 LangGraph 的对话状态,并按用户隔离","truncated":false}
